@@ -1,0 +1,31 @@
+﻿  DungeonGame.cpp
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\GameCharacter.h(53,25): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'DungeonGame.cpp')
+  
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\Tile.h(10,19): warning C4091: 'static ': ignored on left of 'const Direction' when no variable is declared
+  (compiling source file 'DungeonGame.cpp')
+  
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.h(124,28): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'DungeonGame.cpp')
+  
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(68,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(85,59): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(175,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(175,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(199,17): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(199,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(288,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(288,70): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(386,40): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(454,53): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(454,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(455,43): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(477,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(477,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(478,42): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(612,75): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(612,65): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(612,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\DungeonGame.cpp(612,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\Tile.h(24,1): warning C4715: 'FlipDirection': not all control paths return a value
+  DungeonQuest2026PathFinder.vcxproj -> C:\Users\ignac\Documents\JMC Work\AGA322 - Game Dev 2\DungeonQuest2026PathFinder\x64\Debug\DungeonQuest2026PathFinder.exe
